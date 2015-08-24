@@ -5,4 +5,4 @@ Welcome to the Percolation wiki!
 **Note: That Algorithm was written as a proof of concepts for Weighted-Quick-Union-Find Algorithm**
 
 ![](http://coursera.cs.princeton.edu/algs4/assignments/percolates.png)
-[Percolation In Action](https://youtu.be/w0wBi1auJEo)
+![Percolation In Action](https://youtu.be/w0wBi1auJEo)
